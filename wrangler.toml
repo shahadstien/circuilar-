@@ -1,0 +1,10 @@
+name = "inclusive-places-ai"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+PROVIDER = "gemini"                 # "gemini" or "openai" (OpenAI-compatible: Groq, OpenRouter, OpenAI)
+MODEL = "gemini-3.5-flash"          # check your provider's model list for current ids
+BASE_URL = ""                       # only for PROVIDER = "openai", e.g. "https://api.groq.com/openai/v1"
+JSON_MODE = "true"
+ALLOWED_ORIGINS = "*"               # change to your site, e.g. "https://yourname.github.io"
